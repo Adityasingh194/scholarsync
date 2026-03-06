@@ -1,0 +1,6 @@
+myenv/
+pycache/
+.env
+*.pyc
+node_modules/
+.vscode/
